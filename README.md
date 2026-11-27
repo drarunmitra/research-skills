@@ -42,7 +42,8 @@ Guide and how-to: https://drarunmitra.github.io/research-skills/
 - report-infographic-plates: build infographic plates and per-area sheets for a Typst or Quarto report from the project's own output files, with a build that fails on layout errors, a number check on plate text and a fresh-agent audit.
 
 ### Teaching
-- slides-creator-skill: build minimal Quarto Reveal.js teaching decks.
+- slides-creator-skill: build minimal Quarto Reveal.js teaching decks, with a layout checker, PDF export and a facilitator-guide template.
+- ai-output-audit: test what an AI tool really produces (repeated runs, reference existence check, tally of caught and invented content) before a deck or paper makes a claim about it.
 - academic-course-creator: build a whole course as a Quarto site plus its slide decks, teaching datasets, participant emails and Moodle question banks, all derived from one course manifest.
 - plain-instructions: turn any instruction a learner follows into a numbered procedure with an explicit success criterion, and lint it with the bundled check.sh.
 
@@ -64,7 +65,8 @@ Skills fall into two classes. Pure-reasoning skills run on any LLM, including br
 | time-series | Environment-dependent | Yes (CLI/agent) | Yes (CLI/agent) | Yes (CLI/agent) | R with tidyverts (tsibble, feasts, fable) |
 | reproducible-repo | Environment-dependent | Yes (CLI/agent) | Yes (CLI/agent) | Yes (CLI/agent) | git, Quarto, R |
 | zotero-cite | Environment-dependent | Yes (CLI/agent) | Yes (CLI/agent) | Yes (CLI/agent) | shell, Zotero with Better BibTeX on local API port 23119 |
-| slides-creator-skill | Environment-dependent | Yes (CLI/agent) | Yes (CLI/agent) | Yes (CLI/agent) | Quarto, git |
+| slides-creator-skill | Environment-dependent | Yes (CLI/agent) | Yes (CLI/agent) | Yes (CLI/agent) | Quarto, git, Node, decktape, Chrome |
+| ai-output-audit | Environment-dependent | Yes (CLI/agent) | Yes (CLI/agent) | Yes (CLI/agent) | Python 3, shell, internet |
 | academic-course-creator | Environment-dependent | Yes (CLI/agent) | Yes (CLI/agent) | Yes (CLI/agent) | Quarto, git; R only when the course teaches R |
 | plain-instructions | Environment-dependent | Yes (CLI/agent) | Yes (CLI/agent) | Yes (CLI/agent) | bash (for check.sh) |
 

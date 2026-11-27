@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facilitator Guide: SESSION TITLE</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1d2327; --muted: #5d6870; --line: #d8dde1;
+    --accent: #1f5560; --maroon: #9e2a2b; --soft: #f1f5f6; --warn: #fff6e5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15191b; --fg: #e8ecee; --muted: #9aa6ad; --line: #2e373c;
+      --accent: #6fb4c2; --maroon: #e58a8b; --soft: #1d2427; --warn: #2a2418;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 24px 16px 80px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.35rem; margin: 2.4rem 0 .6rem; padding-top: .4rem; border-top: 2px solid var(--accent); color: var(--accent); }
+  h3 { font-size: 1.08rem; margin: 1.6rem 0 .4rem; }
+  p, li { max-width: 72ch; }
+  .sub { color: var(--muted); margin: 0 0 1rem; }
+  nav { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 10px 16px; margin: 1rem 0 1.5rem; }
+  nav ol { margin: 4px 0; padding-left: 1.2rem; columns: 2; column-gap: 28px; }
+  nav a { color: var(--accent); text-decoration: none; }
+  table { border-collapse: collapse; width: 100%; margin: .6rem 0 1rem; font-size: .93rem; }
+  th, td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { border-bottom: 2px solid var(--accent); }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  .tablewrap { overflow-x: auto; }
+  .box { background: var(--soft); border-left: 4px solid var(--accent); padding: 8px 14px; margin: 1rem 0; border-radius: 0 6px 6px 0; }
+  .box.warn { background: var(--warn); border-left-color: var(--maroon); }
+  .box p { margin: .3rem 0; }
+  .m { color: var(--maroon); font-weight: 600; }
+  details { border: 1px solid var(--line); border-radius: 6px; margin: .7rem 0; padding: 4px 12px; }
+  summary { cursor: pointer; font-weight: 600; padding: 4px 0; }
+  code { background: var(--soft); padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+  ul.check { list-style: none; padding-left: 0; }
+  ul.check li::before { content: "\2610\00a0"; }
+  @media print { body { font-size: 11pt; } nav { display: none; } h2 { break-after: avoid; } tr, .box { break-inside: avoid; } }
+  @media (max-width: 640px) { nav ol { columns: 1; } h1 { font-size: 1.5rem; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Facilitator Guide</h1>
+<p class="sub">Session N · TITLE · DURATION minutes</p>
+
+<!-- Header table: workshop, when, where, presenter, audience, method, links to deck / PDF / handout -->
+<div class="tablewrap"><table>
+  <tr><th>When</th><td>DATE, TIME</td></tr>
+  <tr><th>Slides</th><td><a href="./">Slide deck (HTML)</a> · <a href="deck.pdf">PDF copy</a> · <a href="handout.pdf">Handout (PDF)</a></td></tr>
+</table></div>
+
+<nav aria-label="Contents"><strong>On this page</strong><ol>
+  <li><a href="#goals">What people should leave with</a></li>
+  <li><a href="#prep">Before the session</a></li>
+  <li><a href="#run">Run of show</a></li>
+  <li><a href="#acts">Activities and answer keys</a></li>
+  <li><a href="#flex">Running late or early</a></li>
+  <li><a href="#qa">Questions you may get</a></li>
+  <li><a href="#scope">Neighbouring sessions</a></li>
+  <li><a href="#verify">Check before you teach</a></li>
+</ol></nav>
+
+<h2 id="goals">1. What people should leave with</h2>
+<ul><li>Three to six outcomes, in the audience's words.</li></ul>
+<div class="box"><p>State what is synthetic. Say "illustrative" out loud.</p></div>
+
+<h2 id="prep">2. Before the session</h2>
+<div class="box warn"><p>Put any "do this first" item here (for example, a model answer the presenter must replace).</p></div>
+<h3>The day before</h3>
+<ul class="check"><li>Print the handout. Open the deck and press S once to see notes.</li></ul>
+<h3>In the room (15 minutes before)</h3>
+<ul class="check"><li>Slides load, text readable from the back row, spare PDF, microphone.</li></ul>
+
+<h2 id="run">3. Run of show</h2>
+<p>Times are clock minutes from the start. They add up to the session length. Slide numbers count divider slides.</p>
+<div class="tablewrap"><table>
+  <thead><tr><th>Minutes</th><th>Slides</th><th>Block and what to do</th></tr></thead>
+  <tbody>
+  <tr><td class="num">0–2</td><td>1–2</td><td><strong>Welcome.</strong> One action per row.</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="acts">4. Activities and answer keys</h2>
+<!-- One subsection per activity: set-up, answer key table (problem, where in the text, what a good answer says),
+     unplanted but genuine problems (credit them), debrief script. -->
+
+<h2 id="flex">5. Running late or early</h2>
+<h3>If you are behind (cut in this order)</h3>
+<ol><li>Slide N: what to say instead. Saves X minutes.</li></ol>
+<p><strong>Never cut</strong> the activity, the key check, or the final checklist.</p>
+<h3>If you are ahead</h3>
+<ul><li>One extension per line.</li></ul>
+
+<h2 id="qa">6. Questions you may get</h2>
+<details><summary>Likely question?</summary><p>Short answer, with the source and its status.</p></details>
+
+<h2 id="scope">7. Stay in your lane: neighbouring sessions</h2>
+<div class="tablewrap"><table>
+  <thead><tr><th>Session</th><th>Owns</th><th>You do</th></tr></thead>
+  <tbody><tr><td>Name, day, time (speaker)</td><td>Topic</td><td>Link or skip</td></tr></tbody>
+</table></div>
+
+<h2 id="verify">8. Check before you teach</h2>
+<div class="box warn"><p><strong>Not verified.</strong> List every claim that was not opened or read in full.</p></div>
+<h3>Synthetic and illustrative</h3>
+<ul><li>List every invented item.</li></ul>
+<h3>Files</h3>
+<ul><li><code>index.html</code>, PDF, handout, raw AI outputs, literature notes.</li></ul>
+
+</div>
+</body>
+</html>
