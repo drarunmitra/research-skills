@@ -13,7 +13,7 @@ import argparse, json, os, re, sys, hashlib
 from pathlib import Path
 
 CACHE = Path(os.environ.get("LFV_CACHE", Path.home() / ".cache" / "learn-from-video"))
-NOTES = Path(os.environ.get("LFV_NOTES", r"C:\Users\Arun\Dropbox\Research\video-notes"))
+NOTES = Path(os.environ.get("LFV_NOTES", str(Path.home() / "video-notes")))
 MODEL = os.environ.get("LFV_MODEL", "gemini-3.5-flash")
 PROMPT_FILE = Path(__file__).resolve().parent.parent / "references" / "note-template.md"
 LONG_VIDEO_SEC = 45 * 60  # warn above this

@@ -43,6 +43,7 @@ Guide and how-to: https://drarunmitra.github.io/research-skills/
 
 ### Teaching
 - slides-creator-skill: build minimal Quarto Reveal.js teaching decks.
+- learn-from-video: turn a video link into a short timestamped note at low token cost (free captions, Gemini reads the transcript, Claude reads only the note).
 - academic-course-creator: build a whole course as a Quarto site plus its slide decks, teaching datasets, participant emails and Moodle question banks, all derived from one course manifest.
 - plain-instructions: turn any instruction a learner follows into a numbered procedure with an explicit success criterion, and lint it with the bundled check.sh.
 
@@ -65,6 +66,7 @@ Skills fall into two classes. Pure-reasoning skills run on any LLM, including br
 | reproducible-repo | Environment-dependent | Yes (CLI/agent) | Yes (CLI/agent) | Yes (CLI/agent) | git, Quarto, R |
 | zotero-cite | Environment-dependent | Yes (CLI/agent) | Yes (CLI/agent) | Yes (CLI/agent) | shell, Zotero with Better BibTeX on local API port 23119 |
 | slides-creator-skill | Environment-dependent | Yes (CLI/agent) | Yes (CLI/agent) | Yes (CLI/agent) | Quarto, git |
+| learn-from-video | Environment-dependent | Yes (CLI/agent) | Yes (CLI/agent) | Yes (CLI/agent) | Python 3, yt-dlp, a paid Gemini API key |
 | academic-course-creator | Environment-dependent | Yes (CLI/agent) | Yes (CLI/agent) | Yes (CLI/agent) | Quarto, git; R only when the course teaches R |
 | plain-instructions | Environment-dependent | Yes (CLI/agent) | Yes (CLI/agent) | Yes (CLI/agent) | bash (for check.sh) |
 

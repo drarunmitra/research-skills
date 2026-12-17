@@ -12,7 +12,7 @@ It lives in the global skills directory, so it is available in every project:
 ~/.claude/skills/academic-writer/SKILL.md
 ```
 
-(On this machine: `C:\Users\Arun\.claude\skills\academic-writer\`.) Restart the Claude Code session if it doesn't yet appear in the skill list.
+(For Claude Code, the folder goes in `~/.claude/skills/academic-writer/`.) Restart the Claude Code session if it doesn't yet appear in the skill list.
 
 ## Use
 
