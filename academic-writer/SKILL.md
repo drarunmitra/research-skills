@@ -116,7 +116,7 @@ Results mirror Methods item for item and in the same order; anything in Results 
 
 ### Discussion
 
-Open with the principal findings (no number-dumping from Results), then compare with prior literature, then strengths and limitations, then a specific conclusion (what should change, for whom). Interpret and compare; do not re-narrate the Results tables.
+Open with the principal findings (no number-dumping from Results), then compare with prior literature, then strengths and limitations, then a specific conclusion (what should change, for whom). Interpret and compare; do not re-narrate the Results tables. The canonical Discussion template is the seven moves in research-writer (answer the question, interpret, locate in the literature, implications, strengths and limitations, future directions, take-home). Use that one template; do not keep a second list here. For Lancet-style journals, also build the claim-evidence matrix and do-not-claim list first (see research-writer).
 
 ## Voice calibration (optional but recommended)
 

@@ -178,13 +178,15 @@ Follow the relevant reporting guideline as the section checklist: STROBE (observ
 
 #### The Discussion answers "so what" -- move by move
 
+Before drafting the Discussion, build two things and keep them beside the draft (see the claim-evidence-matrix skill): (a) a claim-evidence matrix with one row per claim, giving the wording you can defend, the file or table that shows it, the strongest rival explanation, and a strength rating (firm, moderate, weak); (b) a do-not-claim list of statements the data cannot support (cause, "overuse", "first", a named policy effect). Draft only from rows in the matrix. Reread the draft against the do-not-claim list before you hand it over.
+
 One move per paragraph; never restate the Results. A Discussion that interprets, compares, and bounds is usually already strong -- the element most often missing is **future directions**, so check for it explicitly.
 
 1. **Answer the question.** Open with the main finding and what it means -- lead with the finding, not "this study aimed to..." throat-clearing.
 2. **Interpret -- why, not what.** Give the mechanism; proactively raise and *bound* the leading alternative explanation rather than waiting for a reviewer to.
 3. **Locate it in the literature.** Agree or diverge from 2-3+ prior studies and say *why* the difference exists (method, population, context); state the unique contribution.
 4. **Implications.** Practical (what should change in policy/practice) and methodological/theoretical (what transfers beyond this study).
-5. **Limitations.** Specific and honest, framed as boundaries on interpretation -- not self-defeating, not an undifferentiated confession dump.
+5. **Strengths and limitations.** For Lancet-style journals, state strengths as an explicit move, not only limitations: name what is solid (complete coverage, one source for both rounds, checks run, public data) in plain terms, then the limitations. Limitations are specific and honest, framed as boundaries on interpretation -- not self-defeating, not an undifferentiated confession dump.
 6. **Future directions.** Concrete: *what* to do, *how*, and *why it would resolve the open question* -- never "more research is needed". Turn each key limitation into a direction. **This is the most-missed move; a Discussion can score well on 1-5 and still omit it.**
 7. **Take-home.** One plain, jargon-free sentence a non-specialist could repeat.
 
