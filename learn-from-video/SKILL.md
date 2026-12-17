@@ -13,7 +13,7 @@ Turns a video URL into a short timestamped note. A cheap Gemini call reads the l
 python ~/.claude/skills/learn-from-video/scripts/learn_video.py "<URL>" [options]
 ```
 
-The note prints on stdout. Progress prints on stderr. A copy saves to `C:\Users\Arun\Dropbox\Research\video-notes\<id>-<slug>.md`.
+The note prints on stdout. Progress prints on stderr. A copy saves to `~/video-notes/<id>-<slug>.md`. Set `LFV_NOTES` to save somewhere else.
 
 | Need | Option |
 |---|---|

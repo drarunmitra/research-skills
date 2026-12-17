@@ -299,7 +299,7 @@
     <div class="sec-head rv">
       <span class="idx">02</span>
       <h2 class="sec-title">The catalogue</h2>
-      <span class="note">Sixteen skills in six groups. Each entry lists what it does and a phrase that triggers it.</span>
+      <span class="note">Twenty skills in six groups. Each entry lists what it does and a phrase that triggers it.</span>
     </div>
 
     <div class="group-label rv">Analysis</div>
@@ -322,9 +322,19 @@
       <div class="req"><span class="tag pure">Any LLM</span></div>
     </div>
 
-    <div class="group-label rv">Writing &amp; review</div>
     <div class="entry rv">
       <div class="num">03</div>
+      <div class="body">
+        <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/epi-thinking">epi-thinking</a></div>
+        <div class="desc">Choose a study design, pick the right measure and denominator, sign and size the biases rather than list them, and appraise a study you are reading. A companion to peer-reviewer.</div>
+        <div class="trig">Triggers on <b>"which study design fits"</b>, <b>"how big is this bias"</b>, <b>"can I believe this study"</b></div>
+      </div>
+      <div class="req"><span class="tag pure">Any LLM</span></div>
+    </div>
+
+    <div class="group-label rv">Writing &amp; review</div>
+    <div class="entry rv">
+      <div class="num">04</div>
       <div class="body">
         <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/research-writer">research-writer</a></div>
         <div class="desc">Draft, structure and revise academic writing of any kind: theses, journal manuscripts, grant proposals and reports. IMRaD templates, argument discipline, and 23 named writing-problem fixes.</div>
@@ -333,7 +343,7 @@
       <div class="req"><span class="tag pure">Any LLM</span></div>
     </div>
     <div class="entry rv">
-      <div class="num">04</div>
+      <div class="num">05</div>
       <div class="body">
         <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/academic-writer">academic-writer</a></div>
         <div class="desc">The canonical humaniser: strip AI tells, calibrate every claim to the strength of its evidence, verify or flag citations rather than fabricate them, and convert citation styles. A revision skill, run last.</div>
@@ -342,7 +352,7 @@
       <div class="req"><span class="tag pure">Any LLM</span></div>
     </div>
     <div class="entry rv">
-      <div class="num">05</div>
+      <div class="num">06</div>
       <div class="body">
         <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/peer-reviewer">peer-reviewer</a></div>
         <div class="desc">Read a manuscript as a journal editor and reviewer would: an editorial recommendation, prioritised comments tied to the text, a methods-and-statistics critique against the right reporting guideline, and a claim-versus-evidence audit.</div>
@@ -353,7 +363,7 @@
 
     <div class="group-label rv">Citations &amp; reproducibility</div>
     <div class="entry rv">
-      <div class="num">06</div>
+      <div class="num">07</div>
       <div class="body">
         <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/zotero-cite">zotero-cite</a></div>
         <div class="desc">Find and verify a reference, add it to Zotero through the local API, export the collection to a .bib, and cite it from Quarto, R Markdown or LaTeX with @citekey. Keeps the bibliography reproducible.</div>
@@ -362,7 +372,7 @@
       <div class="req"><span class="tag env">Environment</span></div>
     </div>
     <div class="entry rv">
-      <div class="num">07</div>
+      <div class="num">08</div>
       <div class="body">
         <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/reproducible-repo">reproducible-repo</a></div>
         <div class="desc">Package a finished analysis (code, data and manuscript) into a public, citable, reproducible repository and archive it for a DOI. Handles non-redistributable data, large binaries, CITATION.cff, .zenodo.json and Quarto front-matter.</div>
@@ -371,9 +381,19 @@
       <div class="req"><span class="tag env">Environment</span></div>
     </div>
 
+    <div class="entry rv">
+      <div class="num">09</div>
+      <div class="body">
+        <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/docs-conflict-check">docs-conflict-check</a></div>
+        <div class="desc">Find where a project&rsquo;s working documents (plans, review rounds, verification logs, handoffs) contradict each other. Read-only: it reports file, line and quote, and never edits.</div>
+        <div class="trig">Triggers on <b>"do my docs disagree anywhere"</b>, <b>"is anything stale"</b>, <b>"what is still open"</b></div>
+      </div>
+      <div class="req"><span class="tag env">Environment</span></div>
+    </div>
+
     <div class="group-label rv">Teaching</div>
     <div class="entry rv">
-      <div class="num">08</div>
+      <div class="num">10</div>
       <div class="body">
         <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/slides-creator-skill">slides-creator-skill</a></div>
         <div class="desc">Build and publish teaching decks as Quarto Reveal.js presentations in a deliberately minimal house style: stock defaults plus a tiny stylesheet, with structure from native Quarto constructs, never bespoke CSS.</div>
@@ -383,7 +403,7 @@
     </div>
 
     <div class="entry rv">
-      <div class="num">09</div>
+      <div class="num">11</div>
       <div class="body">
         <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/academic-course-creator">academic-course-creator</a></div>
         <div class="desc">Build a whole course as a Quarto website with a slide deck per session, generated teaching datasets, participant emails and a Moodle question bank, all derived from one course manifest.</div>
@@ -392,7 +412,7 @@
       <div class="req"><span class="tag env">Environment</span></div>
     </div>
     <div class="entry rv">
-      <div class="num">10</div>
+      <div class="num">12</div>
       <div class="body">
         <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/plain-instructions">plain-instructions</a></div>
         <div class="desc">Rewrite any instruction a learner will follow into a numbered procedure in plain English, with one action per step and a literal success check after each step.</div>
@@ -401,9 +421,28 @@
       <div class="req"><span class="tag pure">Any LLM</span></div>
     </div>
 
+    <div class="entry rv">
+      <div class="num">13</div>
+      <div class="body">
+        <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/ai-output-audit">ai-output-audit</a></div>
+        <div class="desc">Test what an AI tool really produces before a talk, paper or course says something about it: repeated runs, a check that cited references exist, and an honest tally of what was caught and what was invented.</div>
+        <div class="trig">Triggers on <b>"does AI invent references"</b>, <b>"test this AI review"</b>, <b>"audit the AI output in this deck"</b></div>
+      </div>
+      <div class="req"><span class="tag env">Environment</span></div>
+    </div>
+    <div class="entry rv">
+      <div class="num">14</div>
+      <div class="body">
+        <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/learn-from-video">learn-from-video</a></div>
+        <div class="desc">Turn a video link into a short timestamped note at low token cost. Free captions first, Gemini reads the long transcript, and Claude reads only the note.</div>
+        <div class="trig">Triggers on <b>"watch this video"</b>, <b>"what does this tutorial say"</b>, <b>"take notes on this lecture"</b></div>
+      </div>
+      <div class="req"><span class="tag env">Environment</span></div>
+    </div>
+
     <div class="group-label rv">Policy documents &amp; reports</div>
     <div class="entry rv">
-      <div class="num">11</div>
+      <div class="num">15</div>
       <div class="body">
         <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/health-policy-brief">health-policy-brief</a></div>
         <div class="desc">Draft and check health policy briefs, action plans and dossiers for officials. Opens with a summary box, traces every number and citation, labels forecasts as scenarios, and ships a text checker and a fresh-agent audit prompt.</div>
@@ -412,7 +451,7 @@
       <div class="req"><span class="tag pure">Any LLM</span></div>
     </div>
     <div class="entry rv">
-      <div class="num">12</div>
+      <div class="num">16</div>
       <div class="body">
         <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/district-risk-tiers">district-risk-tiers</a></div>
         <div class="desc">Rank districts or sub-districts into High, Moderate and Low tiers with a rule fixed before results, what-if stability runs, a coverage check and an independent rebuild. Four R scripts, tested on synthetic data.</div>
@@ -421,7 +460,7 @@
       <div class="req"><span class="tag env">Environment</span></div>
     </div>
     <div class="entry rv">
-      <div class="num">13</div>
+      <div class="num">17</div>
       <div class="body">
         <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/report-infographic-plates">report-infographic-plates</a></div>
         <div class="desc">Build infographic plates and per-area sheets for a Typst or Quarto report from the project's own output files. A build that fails on layout errors, a number check on plate text, page placement rules and a fresh-agent audit.</div>
@@ -430,7 +469,7 @@
       <div class="req"><span class="tag env">Environment</span></div>
     </div>
     <div class="entry rv">
-      <div class="num">14</div>
+      <div class="num">18</div>
       <div class="body">
         <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/numbers-audit">numbers-audit</a></div>
         <div class="desc">Prove that every number in a manuscript or report traces to a file the pipeline wrote. A builder script and a checker script catch numbers from memory, invented numbers and stale numbers after a rerun.</div>
@@ -439,7 +478,7 @@
       <div class="req"><span class="tag env">Environment</span></div>
     </div>
     <div class="entry rv">
-      <div class="num">15</div>
+      <div class="num">19</div>
       <div class="body">
         <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/typst-report-tikz">typst-report-tikz</a></div>
         <div class="desc">Build a designed PDF report from Quarto with a custom Typst template and TikZ diagrams. Notes on references, page numbering, full-page plates, locked PDFs and layout checks.</div>
@@ -450,7 +489,7 @@
 
     <div class="group-label rv">Non-academic content</div>
     <div class="entry rv">
-      <div class="num">16</div>
+      <div class="num">20</div>
       <div class="body">
         <div class="name"><a href="https://github.com/drarunmitra/research-skills/tree/main/content-research-writer">content-research-writer</a></div>
         <div class="desc">A writing partner for non-academic content: blogs, newsletters and thought leadership. Collaborative outlining, sharper hooks, section-by-section feedback, and your voice preserved. Fenced off from the academic track.</div>
@@ -490,6 +529,10 @@
           <tr><td class="skill">report-infographic-plates</td><td>Environment</td><td class="cli">CLI / agent</td><td class="cli">CLI / agent</td><td class="cli">CLI / agent</td><td class="req">node + Playwright, Python, R, quarto</td></tr>
           <tr><td class="skill">numbers-audit</td><td>Environment</td><td class="cli">CLI / agent</td><td class="cli">CLI / agent</td><td class="cli">CLI / agent</td><td class="req">shell, R or Python</td></tr>
           <tr><td class="skill">typst-report-tikz</td><td>Environment</td><td class="cli">CLI / agent</td><td class="cli">CLI / agent</td><td class="cli">CLI / agent</td><td class="req">quarto + Typst, LaTeX for TikZ</td></tr>
+          <tr><td class="skill">epi-thinking</td><td>Pure reasoning</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="req">none</td></tr>
+          <tr><td class="skill">docs-conflict-check</td><td>Environment</td><td class="cli">CLI / agent</td><td class="cli">CLI / agent</td><td class="cli">CLI / agent</td><td class="req">Python 3</td></tr>
+          <tr><td class="skill">ai-output-audit</td><td>Environment</td><td class="cli">CLI / agent</td><td class="cli">CLI / agent</td><td class="cli">CLI / agent</td><td class="req">Python 3, shell, internet</td></tr>
+          <tr><td class="skill">learn-from-video</td><td>Environment</td><td class="cli">CLI / agent</td><td class="cli">CLI / agent</td><td class="cli">CLI / agent</td><td class="req">Python 3, yt-dlp, a paid Gemini API key</td></tr>
         </tbody>
       </table>
     </div>
